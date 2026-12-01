@@ -23,6 +23,21 @@ portfolio, and routes interested visitors to a conversation.
 
 ---
 
+## Service lines
+
+1. **Local business packages** — business hub page, WhatsApp inquiry flow, Google Business
+   visibility, digital catalogue, bookings, maintenance. Fixed-scope, priced in `pricing.html`.
+2. **App modernisation** — for software teams, quoted per project. Slow or legacy modules are
+   rebuilt in Rust, with the original's behaviour recorded first and every case replayed before
+   anything switches over. Directed, AI-assisted work using open-source migration tooling
+   ([rust-anything](https://github.com/erkamyaman/rust-anything)) — not a hand-written Rust
+   team, and no case studies are claimed because none have been delivered yet.
+
+Service line 2 is a deliberately separate audience. It is documented on `services.html` under
+"A different kind of client" and is not part of the local-business packages.
+
+---
+
 ## Live website and contact
 
 | | |

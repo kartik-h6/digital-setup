@@ -27,10 +27,11 @@ portfolio, and routes interested visitors to a conversation.
 
 1. **Local business packages** — business hub page, WhatsApp inquiry flow, Google Business
    visibility, digital catalogue, bookings, maintenance. Fixed-scope, priced in `pricing.html`.
-2. **Portfolio site — ₹1,499** — for students and professionals. Home, about and contact pages
-   plus projects, certifications and a downloadable resume, on their own domain. One link to
-   put in a resume, LinkedIn profile or WhatsApp bio. A different buyer from the local-business
-   packages, so it is priced and presented separately on `pricing.html`.
+2. **Three-tier setup ladder — ₹1,499 / ₹2,999 / ₹4,999** — cumulative: each tier includes
+   everything below it. Basic (₹1,499) is home/about/contact on a free subdomain with no custom
+   domain; Standard (₹2,999) adds projects, certifications, resume, catalogue, hours and SEO;
+   Complete (₹4,999) adds the custom domain (first year included), enquiry routing, bookings,
+   reusable sections and priority support. One-time build, no monthly fee.
 3. **App modernisation** — for software teams, quoted per project. Slow or legacy modules are
    rebuilt in Rust, with the original's behaviour recorded first and every case replayed before
    anything switches over. Directed, AI-assisted work using open-source migration tooling

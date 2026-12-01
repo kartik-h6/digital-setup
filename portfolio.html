@@ -157,6 +157,21 @@
             </ul>
             <p class="text-xs text-muted/70 mt-6"><span class="lang-en">Live demo links are being prepared. These are illustrative concept projects, not completed client engagements.</span><span class="lang-kn">ಲೈವ್ ಡೆಮೊ ಲಿಂಕ್‌ಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ. ಇವು ಉದಾಹರಣಾತ್ಮಕ ಪರಿಕಲ್ಪನಾ ಯೋಜನೆಗಳು, ಪೂರ್ಣಗೊಂಡ ಗ್ರಾಹಕ ಯೋಜನೆಗಳಲ್ಲ.</span></p>
         </article>
+
+        <article class="cyber-card rounded-2xl p-8">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full mb-5"><span class="lang-en">Service line · pilot</span><span class="lang-kn">ಸೇವಾ ವಿಭಾಗ · ಪೈಲಟ್</span></span>
+            <h2 class="font-display font-bold text-white text-xl mb-3"><span class="lang-en">App modernisation</span><span class="lang-kn">ಅಪ್ಲಿಕೇಶನ್ ಆಧುನೀಕರಣ</span></h2>
+            <p class="text-sm text-muted leading-relaxed mb-6"><span class="text-slate-300 font-semibold"><span class="lang-en">Problem:</span><span class="lang-kn">ಸಮಸ್ಯೆ:</span></span> <span class="lang-en">A working product where one slow or legacy module has become the bottleneck — and a rewrite from scratch is too risky to justify.</span><span class="lang-kn">ಒಂದು ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ಉತ್ಪನ್ನದಲ್ಲಿ ಒಂದು ನಿಧಾನ ಅಥವಾ ಹಳೆಯ ಮಾಡ್ಯೂಲ್ ಅಡಚಣೆಯಾಗಿ ಪರಿಣಮಿಸಿದೆ — ಮತ್ತು ಅದನ್ನು ಮೊದಲಿನಿಂದ ಮರುಬರೆಯುವುದು (rewrite from scratch) ತುಂಬಾ ಅಪಾಯಕಾರಿಯಾಗಿದೆ.</span></p>
+            <p class="text-sm text-muted leading-relaxed mb-6"><span class="text-slate-300 font-semibold"><span class="lang-en">Objective:</span><span class="lang-kn">ಉದ್ದೇಶ:</span></span> <span class="lang-en">Move that module to Rust without changing how it behaves, proven case by case rather than assumed.</span><span class="lang-kn">ಅದರ ನಡವಳಿಕೆಯನ್ನು ಬದಲಾಯಿಸದೆ ಆ ಮಾಡ್ಯೂಲ್ ಅನ್ನು Rust ಗೆ ಸ್ಥಳಾಂತರಿಸುವುದು, ಊಹಿಸುವ ಬದಲು ಪ್ರಕರಣದಿಂದ ಪ್ರಕರಣಕ್ಕೆ ಸಾಬೀತುಪಡಿಸುವುದು.</span></p>
+            <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex gap-3"><span class="text-cyan-400">&#10003;</span> <span><span class="lang-en">The original's behaviour is recorded first — what it returns, what it throws and what it prints</span><span class="lang-kn">ಮೊದಲು ಮೂಲ ನಡವಳಿಕೆಯನ್ನು ದಾಖಲಿಸಲಾಗುತ್ತದೆ — ಅದು ಏನನ್ನು ಹಿಂದಿರುಗಿಸುತ್ತದೆ, ಏನನ್ನು ಥ್ರೋ ಮಾಡುತ್ತದೆ ಮತ್ತು ಏನನ್ನು ಪ್ರಿಂಟ್ ಮಾಡುತ್ತದೆ ಎಂಬುದನ್ನು</span></span></li>
+                    <li class="flex gap-3"><span class="text-cyan-400">&#10003;</span> <span><span class="lang-en">Every recorded case is replayed against the Rust port until it matches</span><span class="lang-kn">ದಾಖಲಾದ ಪ್ರತಿಯೊಂದು ಪ್ರಕರಣವನ್ನು Rust ಪೋರ್ಟ್ ವಿರುದ್ಧ ಅದು ಹೊಂದಿಕೆಯಾಗುವವರೆಗೆ ಮರುಪ್ರಸಾರ ಮಾಡಲಾಗುತ್ತದೆ</span></span></li>
+                    <li class="flex gap-3"><span class="text-cyan-400">&#10003;</span> <span><span class="lang-en">Benchmarked against the original, bridge overhead included</span><span class="lang-kn">ಮೂಲದೊಂದಿಗೆ ಬೆಂಚ್‌ಮಾರ್ಕ್ ಮಾಡಲಾಗುತ್ತದೆ, ಬ್ರಿಡ್ಜ್ ಓವರ್‌ಹೆಡ್ ಸೇರಿ</span></span></li>
+                    <li class="flex gap-3"><span class="text-cyan-400">&#10003;</span> <span><span class="lang-en">Nothing is switched over until the acceptance gate passes</span><span class="lang-kn">ಅಕ್ಸೆಪ್ಟೆನ್ಸ್ ಗೇಟ್ ಪಾಸ್ ಆಗುವವರೆಗೆ ಯಾವುದನ್ನೂ ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ</span></span></li>
+                    <li class="flex gap-3"><span class="text-cyan-400">&#10003;</span> <span><span class="lang-en">The original keeps running throughout, one unit at a time</span><span class="lang-kn">ಮೂಲವು ಉದ್ದಕ್ಕೂ ರನ್ ಆಗುತ್ತಲೇ ಇರುತ್ತದೆ, ಒಂದು ಬಾರಿಗೆ ಒಂದು ಯೂನಿಟ್</span></span></li>
+            </ul>
+            <p class="text-xs text-muted/70 mt-6"><span class="lang-en">No completed engagements yet — this is a new service line. A scoped pilot is agreed before any work starts: the unit, the cases and the acceptance gate.</span><span class="lang-kn">ಇನ್ನೂ ಯಾವುದೇ ಪೂರ್ಣಗೊಂಡ ಎಂಗೇಜ್‌ಮೆಂಟ್‌ಗಳಿಲ್ಲ — ಇದು ಹೊಸ ಸರ್ವಿಸ್ ಲೈನ್. ಯಾವುದೇ ಕೆಲಸ ಪ್ರಾರಂಭವಾಗುವ ಮೊದಲು ಒಂದು ಸ್ಕೋಪ್ಡ್ ಪೈಲಟ್ ಅನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಲಾಗುತ್ತದೆ: ಯೂನಿಟ್, ಪ್ರಕರಣಗಳು ಮತ್ತು ಅಕ್ಸೆಪ್ಟೆನ್ಸ್ ಗೇಟ್.</span></p>
+        </article>
 </section>
 
 <section class="py-20 px-6 relative z-10 reveal">

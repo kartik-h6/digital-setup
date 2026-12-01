@@ -27,13 +27,17 @@ portfolio, and routes interested visitors to a conversation.
 
 1. **Local business packages** — business hub page, WhatsApp inquiry flow, Google Business
    visibility, digital catalogue, bookings, maintenance. Fixed-scope, priced in `pricing.html`.
-2. **App modernisation** — for software teams, quoted per project. Slow or legacy modules are
+2. **Portfolio site — ₹1,499** — for students and professionals. Home, about and contact pages
+   plus projects, certifications and a downloadable resume, on their own domain. One link to
+   put in a resume, LinkedIn profile or WhatsApp bio. A different buyer from the local-business
+   packages, so it is priced and presented separately on `pricing.html`.
+3. **App modernisation** — for software teams, quoted per project. Slow or legacy modules are
    rebuilt in Rust, with the original's behaviour recorded first and every case replayed before
    anything switches over. Directed, AI-assisted work using open-source migration tooling
    ([rust-anything](https://github.com/erkamyaman/rust-anything)) — not a hand-written Rust
    team, and no case studies are claimed because none have been delivered yet.
 
-Service line 2 is a deliberately separate audience. It is documented on `services.html` under
+Service lines 2 and 3 are deliberately separate audiences. It is documented on `services.html` under
 "A different kind of client" and is not part of the local-business packages.
 
 ---

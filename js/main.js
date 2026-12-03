@@ -62,3 +62,39 @@
         boot();
     }
 })();
+
+
+/* --------------------------------------------------------------------------
+   Performance gate. Decides once, early, whether the glass nav is allowed to
+   run a backdrop filter. Reduced motion, the browser's own slow-update hint,
+   core count and memory are checked first, then a real half-second of frames
+   taken only after the page settles — sampling on load measures parsing and
+   font loading, not the effect, and downgrades capable machines.
+   -------------------------------------------------------------------------- */
+(function perfGate() {
+  var root = document.documentElement;
+
+  var tooSlow =
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    window.matchMedia('(update: slow)').matches ||
+    (navigator.hardwareConcurrency || 8) <= 4 ||
+    (navigator.deviceMemory || 8) <= 4;
+
+  if (tooSlow) { root.setAttribute('data-perf', 'low'); return; }
+
+  root.setAttribute('data-perf', 'high');
+
+  var probe = function () {
+    var frames = 0, start = 0;
+    var sample = function (t) {
+      if (!start) start = t;
+      frames += 1;
+      if (t - start < 500) { requestAnimationFrame(sample); return; }
+      if ((frames / (t - start)) * 1000 < 50) root.setAttribute('data-perf', 'low');
+    };
+    requestAnimationFrame(sample);
+  };
+
+  if (document.readyState === 'complete') setTimeout(probe, 600);
+  else window.addEventListener('load', function () { setTimeout(probe, 600); }, { once: true });
+})();

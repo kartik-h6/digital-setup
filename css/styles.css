@@ -36,11 +36,24 @@ h1, h2, h3, h4, .font-display {
     background-size: 40px 40px;
 }
 
+/* Liquid glass nav. Deep blur, a saturation lift so colour bleeds through, and
+   a specular rim along the top edge. Frosted glass rather than optical
+   refraction — bending the backdrop optically needs WebGL, which would cost
+   more than the effect is worth on the phones this site is built for. */
 .glass-nav {
-    background: rgba(15, 23, 42, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background: rgba(15, 23, 42, 0.58);
+    backdrop-filter: blur(22px) saturate(180%) brightness(1.05);
+    -webkit-backdrop-filter: blur(22px) saturate(180%) brightness(1.05);
     border-bottom: 1px solid var(--line);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Devices that cannot afford a backdrop filter get the flat surface instead. */
+[data-perf="low"] .glass-nav {
+    background: rgba(15, 23, 42, 0.96);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
 }
 
 .cyber-card {

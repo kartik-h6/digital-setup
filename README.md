@@ -272,6 +272,18 @@ honesty about what is delivered, and no invented results.
 
 ---
 
+## Engineering references
+
+Notes on the tooling this site is built with, kept inside the repo so they can be checked rather
+than remembered.
+
+- [GitHub Spec Kit](docs/references/github-spec-kit.md) — Spec-Driven Development toolkit
+  ([github/spec-kit](https://github.com/github/spec-kit)). Recorded for page and pricing work,
+  where a written spec keeps the copy, the Kannada parity and the pricing tiers in step. Not
+  installed in this repository; the note says which parts are unverified.
+
+---
+
 ## License
 
 No open-source license is currently declared. All rights reserved by TECHSTUDYHUBCORE

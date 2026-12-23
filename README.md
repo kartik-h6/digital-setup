@@ -284,6 +284,20 @@ than remembered.
 
 ---
 
+## Page teardowns
+
+Reverse-engineering notes on pages worth learning from, kept in the repo so a design
+decision can be checked against something other than memory.
+
+- [Druto starter page](docs/references/druto-starter-page-teardown.md) — the acquisition page
+  for a ₹999/year QR-loyalty product ([druto.in/buy/starter](https://druto.in/buy/starter/)).
+  Section-by-section anatomy, seven conversion mechanisms, the parts worth deliberately not
+  copying, and a twelve-block template mapped onto this site's ₹1,499 / ₹2,999 / ₹4,999
+  ladder. Written from the rendered page text; the HTML source and performance numbers were
+  not available, and the note marks what is inference rather than observation.
+
+---
+
 ## License
 
 No open-source license is currently declared. All rights reserved by TECHSTUDYHUBCORE

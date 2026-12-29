@@ -281,6 +281,10 @@ than remembered.
   ([github/spec-kit](https://github.com/github/spec-kit)). Recorded for page and pricing work,
   where a written spec keeps the copy, the Kannada parity and the pricing tiers in step. Not
   installed in this repository; the note says which parts are unverified.
+- [Eight words that replace "make it premium"](docs/references/premium-website-keywords.md) —
+  the design-brief vocabulary (visual hierarchy, 12-column grid, type scale, one accent colour,
+  and four motion terms) with what each actually instructs and when to leave the motion out.
+  For this site: use the structure words, keep the heavy motion off the pages a buyer reads.
 
 ---
 

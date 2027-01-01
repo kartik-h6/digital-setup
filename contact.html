@@ -138,6 +138,62 @@
     </div>
 </section>
 
+<section class="py-12 px-6 max-w-3xl mx-auto relative z-10 reveal" id="whatsapp-form">
+    <div class="cyber-card p-8 rounded-2xl border-t-2 border-t-cyan-500">
+        <p class="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2"><span class="lang-en">Tell us what your business needs</span><span class="lang-kn">ನಿಮ್ಮ ವ್ಯಾಪಾರದ ಅಗತ್ಯ ಹೇಳಿ</span></p>
+        <h2 class="font-display font-bold text-white text-xl mb-2"><span class="lang-en">Choose a starting point, tell us a little, and we'll continue on WhatsApp</span><span class="lang-kn">ಆರಂಭಿಕ ಹಂತವನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಸ್ವಲ್ಪ ವಿವರ ಹೇಳಿ, ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಮುಂದುವರಿಸುತ್ತೇವೆ</span></h2>
+        <p class="text-sm text-muted leading-relaxed mb-6"><span class="lang-en">You'll speak directly with Kartik — founder at TechStudyHubCore. Nothing is sent until you press the button; WhatsApp opens with the message written so you can edit it first.</span><span class="lang-kn">ಕಾರ್ತಿಕ್ ಅವರೊಂದಿಗೆ ನೇರವಾಗಿ ಮಾತನಾಡುತ್ತೀರಿ — TechStudyHubCore ಸಂಸ್ಥಾಪಕರು. ಬಟನ್ ಒತ್ತುವವರೆಗೆ ಏನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ; ಸಂದೇಶ ಸಿದ್ಧವಾಗಿ ವಾಟ್ಸಾಪ್ ತೆರೆಯುತ್ತದೆ, ಮೊದಲು ಸಂಪಾದಿಸಬಹುದು.</span></p>
+
+        <form id="waForm" class="wa-form" novalidate>
+            <div class="wa-field">
+                <label for="waPackage"><span class="lang-en">Starting point</span><span class="lang-kn">ಆರಂಭಿಕ ಹಂತ</span></label>
+                <select id="waPackage" name="package">
+                    <option value="Not sure yet — help me choose">Not sure yet — help me choose · ಗೊತ್ತಿಲ್ಲ — ಸಹಾಯ ಮಾಡಿ</option>
+                    <option value="Basic (₹1,499)">Basic — ₹1,499 · ಮೂಲ</option>
+                    <option value="Standard (₹2,999)">Standard — ₹2,999 · ಪ್ರಮಾಣಿತ</option>
+                    <option value="Complete (₹4,999)">Complete — ₹4,999 · ಸಂಪೂರ್ಣ</option>
+                </select>
+            </div>
+
+            <div class="wa-field">
+                <label for="waType"><span class="lang-en">Business type</span><span class="lang-kn">ವ್ಯಾಪಾರದ ಪ್ರಕಾರ</span></label>
+                <select id="waType" name="business-type">
+                    <option value="local business">Local business · ಸ್ಥಳೀಯ ವ್ಯಾಪಾರ</option>
+                    <option value="bakery or food">Bakery / food · ಬೇಕರಿ / ಆಹಾರ</option>
+                    <option value="retail shop">Retail shop · ಚಿಲ್ಲರೆ ಅಂಗಡಿ</option>
+                    <option value="coaching centre">Coaching centre · ಕೋಚಿಂಗ್ ಸೆಂಟರ್</option>
+                    <option value="clinic or healthcare">Clinic / healthcare · ಕ್ಲಿನಿಕ್</option>
+                    <option value="salon or services">Salon / services · ಸಲೂನ್ / ಸೇವೆಗಳು</option>
+                    <option value="restaurant">Restaurant · ರೆಸ್ಟೋರೆಂಟ್</option>
+                    <option value="student or professional portfolio">Student / professional portfolio · ವಿದ್ಯಾರ್ಥಿ / ವೃತ್ತಿಪರ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ</option>
+                    <option value="other">Other · ಇತರೆ</option>
+                </select>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="wa-field">
+                    <label for="waName"><span class="lang-en">Your name</span><span class="lang-kn">ನಿಮ್ಮ ಹೆಸರು</span></label>
+                    <input id="waName" name="name" type="text" autocomplete="name" placeholder="Kartik" />
+                </div>
+                <div class="wa-field">
+                    <label for="waBusiness"><span class="lang-en">Business name (optional)</span><span class="lang-kn">ವ್ಯಾಪಾರದ ಹೆಸರು (ಐಚ್ಛಿಕ)</span></label>
+                    <input id="waBusiness" name="business" type="text" placeholder="Sri Laxmi General Stores" />
+                </div>
+            </div>
+
+            <div class="wa-field">
+                <label for="waNeed"><span class="lang-en">What do you need? (optional)</span><span class="lang-kn">ನಿಮಗೆ ಏನು ಬೇಕು? (ಐಚ್ಛಿಕ)</span></label>
+                <textarea id="waNeed" name="need" rows="3" placeholder="A page with my hours, menu and a WhatsApp button"></textarea>
+            </div>
+
+            <button type="submit" class="bg-cyan-500 text-bg px-6 py-3.5 rounded-xl font-bold text-sm hover:bg-cyan-400 transition-colors">
+                <span class="lang-en">Send on WhatsApp</span><span class="lang-kn">ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಕಳುಹಿಸಿ</span>
+            </button>
+            <p class="text-xs text-muted/70 mt-4"><span class="lang-en">If WhatsApp didn't open automatically,</span><span class="lang-kn">ವಾಟ್ಸಾಪ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆರೆಯದಿದ್ದರೆ,</span> <a id="waFallback" href="#" class="text-cyan-400 hover:underline"><span class="lang-en">tap here to continue</span><span class="lang-kn">ಮುಂದುವರಿಸಲು ಇಲ್ಲಿ ಒತ್ತಿ</span></a>.</p>
+        </form>
+    </div>
+</section>
+
 <section class="py-12 px-6 max-w-5xl mx-auto relative z-10 reveal">
     <div class="cyber-card p-8 rounded-2xl">
         <h2 class="font-display font-bold text-white text-xl mb-6"><span class="lang-en">Details</span><span class="lang-kn">ವಿವರಗಳು</span></h2>

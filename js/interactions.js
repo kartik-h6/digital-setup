@@ -169,47 +169,6 @@
         });
     }
 
-    /* ------------------------------------------- 7. WhatsApp message builder */
-    function initWhatsAppForm() {
-        var form = document.getElementById('waForm');
-        if (!form) return;
-        var fallback = document.getElementById('waFallback');
-        var SITE = (window.TSHC && window.TSHC.SITE) || { whatsapp: '919480727214' };
-
-        function val(id) {
-            var el = document.getElementById(id);
-            return el && el.value ? String(el.value).trim() : '';
-        }
-
-        function build() {
-            var pkg = val('waPackage');
-            var type = val('waType');
-            var name = val('waName');
-            var biz = val('waBusiness');
-            var need = val('waNeed');
-
-            var msg = 'Hello Kartik,';
-            if (name) msg += " I'm " + name;
-            if (biz) msg += (name ? ' from ' : ' I run ') + biz;
-            msg += '. ';
-            msg += "I'm interested in the " + pkg + ' package for my ' + type + '.';
-            if (need) msg += ' ' + need;
-            return 'https://wa.me/' + SITE.whatsapp + '?text=' + encodeURIComponent(msg);
-        }
-
-        function refresh() { if (fallback) fallback.href = build(); }
-
-        form.addEventListener('input', refresh);
-        form.addEventListener('change', refresh);
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var url = build();
-            refresh();
-            window.open(url, '_blank', 'noopener');
-        });
-        refresh();
-    }
-
     function boot() {
         initReveal();
         initMobileMenu();
@@ -217,7 +176,6 @@
         initStepper();
         initCursor();
         initYear();
-        initWhatsAppForm();
     }
 
     if (document.readyState === 'loading') {

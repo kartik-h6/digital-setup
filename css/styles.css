@@ -257,18 +257,3 @@ html.cursor-ready body { cursor: none; }
 @media (min-width: 768px) {
     .step-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
-
-/* --- WhatsApp message builder (contact page) ------------------------------- */
-.wa-form label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em;
-    text-transform: uppercase; color: var(--muted); margin-bottom: .4rem; }
-.wa-form select, .wa-form input, .wa-form textarea {
-    width: 100%; background: var(--surface); border: 1px solid rgba(255,255,255,.1);
-    border-radius: .75rem; color: var(--text); padding: .7rem .9rem; font-size: .9rem;
-    font-family: inherit; line-height: 1.4;
-}
-.wa-form select:focus, .wa-form input:focus, .wa-form textarea:focus {
-    outline: 2px solid var(--cyan); outline-offset: 1px; border-color: var(--cyan);
-}
-.wa-form option { background: var(--surface); color: var(--text); }
-.wa-field { margin-bottom: 1rem; }
-.wa-form textarea { resize: vertical; }

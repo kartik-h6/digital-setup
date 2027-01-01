@@ -191,16 +191,25 @@ npm run build:css
 
 ## Deployment on Netlify
 
-1. Push the repository to GitHub.
-2. In Netlify, choose **Add new site → Import an existing project** and select this repo.
-3. **Build command:** leave empty. **Publish directory:** `/` (repository root).
-4. Add the custom domain and enable HTTPS.
-5. Confirm `robots.txt` and `sitemap.xml` resolve on the production domain, then submit
-   the sitemap in Google Search Console.
+This repository is the deployment source for the Netlify project **tshdigitalsetup**, which serves
+`https://digitalsetup.techstudyhubcore.in`. Netlify builds on every push to `main`.
 
-No environment variables are required for the static site. Any future server-side
-feature (for example an AI endpoint) must run as a Netlify Function — never in client
-JavaScript.
+`netlify.toml` holds the whole deploy configuration:
+
+- **Build command:** none (empty). **Publish directory:** `.` (repository root), set under `[build]`.
+- **Redirects (301):** the old single-page site's URLs — `/privacy-policy`, `/refund-support` and
+  their `.html` forms, plus extensionless `/terms` — now point at `privacy.html`,
+  `support-policy.html` and `terms.html`.
+- **Security headers:** `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`.
+
+To deploy a change: commit to `main` and push; Netlify rebuilds and publishes. A manual rebuild is
+**Deploys → Trigger deploy → Deploy site** in the Netlify project.
+
+After a deploy, confirm `robots.txt` and `sitemap.xml` resolve on the production domain, then submit
+the sitemap in Google Search Console.
+
+No environment variables are required for the static site. Any future server-side feature (for
+example an AI endpoint) must run as a Netlify Function — never in client JavaScript.
 
 ---
 
